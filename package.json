@@ -1,0 +1,38 @@
+{
+  "name": "metadata-orchestrator-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Metadata-driven workflow orchestrator (TypeScript port).",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/main.ts",
+    "server": "tsx src/localIngestServer.ts",
+    "bdd": "tsx src/bdd/bddToMetadata.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "scripts:all": "tsx scripts/runAll.ts",
+    "scripts:context": "tsx scripts/testContext.ts",
+    "scripts:actionLayer": "tsx scripts/testActionLayer.ts",
+    "scripts:execution": "tsx scripts/testExecution.ts",
+    "scripts:metadataReader": "tsx scripts/testMetadataReader.ts",
+    "scripts:suiteExecution": "tsx scripts/testSuiteExecution.ts",
+    "scripts:suiteFailFastAndValidation": "tsx scripts/testSuiteFailFastAndValidation.ts",
+    "scripts:retryBehavior": "tsx scripts/testRetryBehavior.ts",
+    "scripts:parallelWorkersAllure": "tsx scripts/testParallelWorkersAllure.ts",
+    "scripts:bddOutputModes": "tsx scripts/testBddOutputModes.ts"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}

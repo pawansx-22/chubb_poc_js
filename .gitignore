@@ -1,0 +1,8 @@
+node_modules/
+dist/
+allure-results/
+tmp_allure_results/
+tmp_allure_workers/
+.env
+*.log
+.DS_Store
